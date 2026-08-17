@@ -1,4 +1,4 @@
-# F5 BIG-IP QKView Virtual Server Inventory Exporter
+# BIG-IP QKView Virtual Server Inventory Exporter
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
